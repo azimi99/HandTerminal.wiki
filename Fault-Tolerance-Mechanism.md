@@ -3,7 +3,7 @@ I like to call this the buffering fault tolerance mechanism. At this stage we ne
 Here's a proposed psuedo code for the fault tolerance mechanism:
 
 
-`
+```
 create counters for fist, next and prev
 initialize the counters to zero
 set a fixed threshold to count (e.g. 30)
@@ -17,4 +17,4 @@ if count > threshold:
 
 set time out for resetting counter
 
-`
+```
